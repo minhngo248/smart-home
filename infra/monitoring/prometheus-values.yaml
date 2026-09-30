@@ -46,6 +46,9 @@ grafana:
     enabled: true
     storageClassName: local-path
     size: 1Gi
+  grafana.ini:
+    plugins:
+      preinstall_auto_update: false
 
 prometheus:
   enabled: true

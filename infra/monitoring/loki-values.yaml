@@ -17,7 +17,7 @@ loki:
   limits_config:
     retention_period: 168h
     retention_stream:
-      - selector: '{namespace=~"kube-system|monitoring|mosquitto"}'
+      - selector: '{namespace=~"kube-system|monitoring|mosquitto|argocd|cert-manager|gitea|zot|tekton-pipelines|tekton-pipelines-resolvers"}'
         priority: 10
         period: 72h
 
